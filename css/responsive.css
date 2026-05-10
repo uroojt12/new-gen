@@ -1,0 +1,250 @@
+@media (max-width: 1025px) {
+  .sec_help .contain .cols {
+    width: calc(100% / 2);
+    padding: 15px;
+  }
+  .banner .contain .col1 .listing li {
+    display: block;
+    width: 100%;
+  }
+  #choose .contain .inner {
+    padding: 36px 35px;
+  }
+  .sec_why .contain .image {
+    padding-bottom: 132%;
+  }
+}
+
+@media (max-width: 991px) {
+  header nav ul > li {
+    padding: 0 12px;
+  }
+
+  header {
+    box-shadow: 0px 0px 4px #ddd;
+  }
+
+  header .toggle {
+    display: flex;
+  }
+
+  [nav].active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  [nav] {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    display: flex;
+    align-content: space-between;
+    flex-flow: column;
+    width: auto;
+    background: #fff;
+    margin: 0;
+    padding: 2rem 5rem;
+    border-top: 0.2rem solid #eee;
+    visibility: hidden;
+    opacity: 0;
+    overflow: auto;
+    z-index: 3;
+    height: 100%;
+  }
+
+  header [nav] ul {
+    width: 100%;
+    flex-flow: wrap;
+    margin: auto 0;
+  }
+
+  header [nav] ul li {
+    width: 100%;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  header [nav] ul li a {
+    color: #000;
+  }
+
+  footer .contain > .flexRow {
+    display: inline-table;
+  }
+
+  footer .contain > .flexRow > .col {
+    width: calc(100% / 2);
+    display: inline-block;
+  }
+  .banner .contain .cols {
+    width: 100%;
+  }
+  .banner .contain .col1 {
+    padding-right: 0px;
+  }
+  .two_cols .contain .cols {
+    width: 100%;
+  }
+  .about .contain .flex:nth-child(odd) .col1 {
+    padding-right: 0px;
+  }
+  .about .contain .flex:nth-child(even) .col1 {
+    padding-left: 0px;
+  }
+  .about .contain .image {
+    position: relative;
+    padding-bottom: 65%;
+  }
+  .about .contain .image img {
+    object-fit: contain;
+  }
+  .banner .contain .image-3 img {
+    object-fit: contain;
+  }
+  .sec_cta .contain .inside {
+    justify-content: flex-start;
+  }
+  .sec_cta .contain .col2 {
+    padding-left: 0;
+    padding-top: 20px;
+  }
+  .testimonials .contain .col {
+    flex: unset;
+  }
+  .testimonials .contain .col1 {
+    width: 100%;
+  }
+  .testimonials .contain .col2 {
+    width: 100%;
+    padding-left: 0;
+  }
+  body .testimonials {
+    background-position: unset;
+  }
+  .sec_wedo .contain .flex {
+    justify-content: center;
+  }
+  .sec_wedo .contain .cols {
+    width: calc(100% / 2);
+  }
+  .about_p .flex {
+    flex-direction: column-reverse;
+  }
+  .about_p .contain .col2 {
+    padding-left: 0px;
+  }
+  .about_p .contain .image img {
+    object-fit: contain;
+  }
+  .about_p .contain .image {
+    position: relative;
+    padding-bottom: 85%;
+  }
+  .sec_why .contain .flex {
+    justify-content: center;
+  }
+  .sec_why .contain .cols {
+    width: calc(100% / 2);
+  }
+  .testimonials.testi_page .contain .item {
+    width: 100%;
+  }
+  .testi_page .contain .detail {
+    height: 5rem;
+  }
+  #contact_sec .contain .flex .col {
+    padding: 9px;
+  }
+}
+
+@media (max-width: 769px) {
+}
+
+@media (max-width: 512px) {
+  .banner .contain .col1 h1 {
+    font-size: 33px;
+  }
+  .banner .contain .image-3 {
+    padding-bottom: 100%;
+  }
+  .sec_help .contain .cols {
+    width: 100%;
+    padding: 15px 0;
+  }
+  body h2 {
+    font-size: 26px;
+  }
+  .about .contain .image {
+    padding-bottom: 81%;
+  }
+  .sec_wedo .contain .cols {
+    width: 100%;
+    padding: 10px 0;
+  }
+  .testimonials .contain .client-info {
+    display: block;
+  }
+  .testimonials .contain .client-content {
+    margin-left: 0;
+    position: relative;
+    top: unset;
+    margin-top: 23px;
+  }
+  .testimonials .contain .inner .cntnt {
+    padding: 36px;
+  }
+  .testimonials .contain .client-quote {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+  }
+  .testimonials .contain .owl-dots {
+    position: relative;
+    z-index: -1;
+  }
+  footer .contain > .flexRow > .col {
+    width: 100%;
+  }
+  #choose .contain .flexRow > .cols {
+    width: 100%;
+  }
+  #choose .contain .inner {
+    display: block;
+  }
+  #choose .contain .inner > .icon {
+    margin-bottom: 21px;
+  }
+  .sec_why .contain .cols {
+    width: 100%;
+    padding: 10px 0;
+  }
+  .sec_why .contain .image {
+    padding-bottom: 106%;
+  }
+  #contact_sec .contain .flex .col {
+    width: 100%;
+    flex: unset;
+    padding: 10px 0;
+  }
+  .contact-form .contain .sec_content {
+    width: 100%;
+  }
+  .contact-form .contain .image {
+    padding-bottom: 114%;
+  }
+  .contact-form .contain .inner {
+    padding: 27px;
+  }
+  .about_p .contain .image {
+    position: relative;
+    padding-bottom: 99%;
+  }
+  body section {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 393px) {
+}
